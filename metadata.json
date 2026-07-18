@@ -1,0 +1,6 @@
+{
+  "name": "NetDecrypt",
+  "description": "A beautiful VPN config parser and decryptor supporting Dark Tunnel, HTTP Custom, HTTP Injector, and NPV Tunnel configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
